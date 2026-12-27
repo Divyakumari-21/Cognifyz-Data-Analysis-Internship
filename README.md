@@ -113,7 +113,7 @@ I also improved my understanding of Python libraries and learned how data analys
 ## Repository Contents
 
 - `Cognifyz.ipynb` - Jupyter Notebook containing the complete analysis and implementation.
-- `Dataset .csv` - Dataset required to run the notebook (if included).
+- `Dataset .csv` - Dataset required to run the notebook.
 
 ## How to Run the Project
 
